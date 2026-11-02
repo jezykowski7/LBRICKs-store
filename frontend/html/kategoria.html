@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LBRICKs</title>
+
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+
+    <link rel="icon" href="../imgs/icons/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/kategoria.css">
+
+    <link rel="stylesheet" href="../fontello-fe41bb78/css/fontello.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar bg-light navbar-expand-xl w-100 fixed-top flex-nowrap">
+
+            <a class="navbar-brand me-4 ms-4 user-select-none" href="../../index.html">
+                <img src="../imgs/logos/LBRICKs-black.png" height="30" class="d-none d-md-block" alt="LBRICKs"
+                    title="LBRICKs">
+                <img src="../imgs/logos/logo.png" height="60" class="d-block d-md-none" alt="logo" title="LBRICKs">
+            </a>
+
+
+            <form class="mx-auto d-flex flex-nowrap">
+                <select id="searchselect" class="text-center fw-bold">
+                    <option selected>Wszystko</option>
+                    <option>Zestawy</option>
+                    <option>Elementy</option>
+                    <option>Figurki</option>
+                </select><input id="searchinput" type="search" placeholder="Wyszukaj..."><button id="searchsubmit"
+                    type="submit"><i class="icon-search"></i></button>
+            </form>
+
+
+            <button type="button" class="navbar-toggler border-0 ms-auto me-2 user-select-none"
+                data-bs-toggle="collapse" data-bs-target="#mainmenu">
+                <img src="../imgs/icons/burger-brick.png" width="50" height="50" alt="burger-brick">
+            </button>
+
+
+            <div id="mainmenu" class="collapse navbar-collapse flex-grow-0 ms-auto">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item me-5 fs-5">
+                        <a class="nav-link" href="index.html">Nowe</a>
+                    </li>
+
+                    <li class="nav-item me-5 fs-5">
+                        <a class="nav-link" href="index.html">Rynek</a>
+                    </li>
+
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="index.html">Społeczność</a>
+                    </li>
+
+                </ul>
+
+                <div class="mx-3">
+                    <button class="mx-1"><i class="icon-user"></i></button>
+                    <button class="ms-1"><i class="icon-basket"></i></button>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main style="padding-top: 130px;">
+
+        <div class="container-fluid">
+
+            <div class="row">
+
+                <div class="col-12 p-0 d-flex align-items-center" id="naglowek">
+                    <h4 class="p-3 ps-4"><b>Kategoria: Brak kategorii</b></h4>                
+                    <div class="ms-auto me-4"><b>0 wyników</b></div>            
+                </div>
+
+
+                <script>
+
+                    for(let k = 0; k < 3 ;k++){
+                        document.write(`
+                            <article class="col-12 row" data-indeks="${k}">
+
+                                <div class="wiecej col-1 d-md-flex d-none" id="lewo" onclick='przesun(this, true)'>
+                                    <b class="ikona"><</b>
+                                </div>
+
+                                <section class="col-md-10 col-12 d-flex position-relative overflow-hidden">
+                        `)
+
+       
+                        for (let i = 0; i < 3; i++) {
+                            document.write(`<div class="inneProdukty ${i !== 0 ? "nastepny" : ""}">`);
+
+                            for (let j = 0; j < 5; j++) {
+                                document.write(`
+                                    <div class="produkt ${j === 4 ? "d-none d-xl-block" : ""}">
+                                        <img src="../imgs/icons/zestawniezaladowany.png" width="160">
+
+                                        <div class="informacje">
+                                            <div class="nazwa"><b>Zestaw ${j + 1}</b></div>
+                                        <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
+                                        </div>
+                                    </div>
+                                `);
+                            }
+
+                            document.write(`</div>`);
+
+                        }
+
+                    
+                        document.write(`
+                                </section>
+
+                                <div class="wiecej col-1 d-md-flex d-none ms-auto" id="prawo" onclick='przesun(this, false)'>
+                                    <b class="ikona">></b>
+                                </div>
+
+                            </article>
+                        `);
+                    }
+
+                </script>
+            
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div id="footerlogo">
+            <img src="../imgs/logos/LBRICKs-white.png" width="200px"><br>
+            <b><i>Wszystko w jednym miejsu</i></b>
+        </div>
+
+        <div id="linki">
+
+        </div>
+    </footer>
+
+    <script src="../script/script.js"></script>
+    <script src="../bootstrap/js/bootstrap.min.js"></script>
+</body>
+
+</html>

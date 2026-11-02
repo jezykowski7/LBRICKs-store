@@ -1,0 +1,10 @@
+article{
+    border-top: 1px dashed rgb(183, 183, 183);
+    margin-top: 40px !important;
+    height: 250px;
+}
+
+.produkt{
+    height: 210px;
+    width: 160px;
+}

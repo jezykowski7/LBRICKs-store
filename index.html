@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LBRICKs</title>
+
+    <link rel="stylesheet" href="frontend/bootstrap/css/bootstrap.min.css">
+
+    <link rel="icon" href="frontend/imgs/icons/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="frontend/style/style.css">
+    <link rel="stylesheet" href="frontend/style/index.css">
+
+    <link rel="stylesheet" href="frontend/fontello-fe41bb78/css/fontello.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar bg-light navbar-expand-xl w-100 fixed-top flex-nowrap">
+
+            <a class="navbar-brand me-4 ms-4 user-select-none" href="index.html">
+                <img src="frontend/imgs/logos/LBRICKs-black.png" height="30" class="d-none d-md-block" alt="LBRICKs"
+                    title="LBRICKs">
+                <img src="frontend/imgs/logos/logo.png" height="60" class="d-block d-md-none" alt="logo" title="LBRICKs">
+            </a>
+
+
+            <form class="mx-auto d-flex flex-nowrap">
+                <select id="searchselect" class="text-center fw-bold">
+                    <option selected>Wszystko</option>
+                    <option>Zestawy</option>
+                    <option>Elementy</option>
+                    <option>Figurki</option>
+                </select><input id="searchinput" type="search" placeholder="Wyszukaj..."><button id="searchsubmit"
+                    type="submit"><i class="icon-search"></i></button>
+            </form>
+
+
+            <button type="button" class="navbar-toggler border-0 ms-auto me-2 user-select-none"
+                data-bs-toggle="collapse" data-bs-target="#mainmenu">
+                <img src="frontend/imgs/icons/burger-brick.png" width="50" height="50" alt="burger-brick">
+            </button>
+
+
+            <div id="mainmenu" class="collapse navbar-collapse flex-grow-0 ms-auto">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item me-5 fs-5">
+                        <a class="nav-link" href="index.html">Nowe</a>
+                    </li>
+
+                    <li class="nav-item me-5 fs-5">
+                        <a class="nav-link" href="index.html">Rynek</a>
+                    </li>
+
+                    <li class="nav-item fs-5">
+                        <a class="nav-link" href="index.html">Społeczność</a>
+                    </li>
+
+                </ul>
+
+                <div class="mx-3">
+                    <button class="mx-1"><i class="icon-user"></i></button>
+                    <button class="ms-1"><i class="icon-basket"></i></button>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main style="padding-top: 90px;">
+
+        <div class="container-fluid">
+
+            <div class="row">
+
+                <section class="d-none d-sm-block" style="margin-bottom: 290px;">
+
+                    <a class="col-12 d-sm-flex sekcjanabaner" href="frontend/html/kategoria.html">
+                        <img src="frontend/imgs/banners/baner1.png" class="baner" alt="banner1" title="Zobacz Ofertę">
+                    </a>
+
+                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="index.html">
+                        <img src="frontend/imgs/banners/baner2.png" class="baner" alt="banner2" title="Załóż konto">
+                    </a>
+
+                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="frontend/html/strona-produktu.html">
+                        <img src="frontend/imgs/banners/baner3.png" class="baner" alt="banner3" title="Idealna oferta">
+                    </a>
+
+                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="index.html">
+                        <img src="frontend/imgs/banners/baner4.png" class="baner" alt="banner4"
+                            title="Wszystko w jednym miejscu">
+                    </a>
+
+                </section>
+
+                <section class="col-md-4 d-flex justify-content-center justify-content-md-end">
+
+                    <a class="kafelek" href="frontend/html/kategoria.html">
+                        <div class="zawartosc">
+                            <div class="fs-5"><b>Zestawy</b></div>
+                            <div>0 Ofert</div>
+                            <img src="frontend/imgs/icons/zestaw.png" class="ikony user-select-none" />
+                        </div>
+                        <div class="pasek" style="background-color: rgba(0, 221, 255, 0.148);"></div>
+                    </a>
+
+                </section>
+
+                <section class="col-md-4 d-flex justify-content-center">
+
+                    <a class="kafelek" href="frontend/html/kategoria.html">
+                        <div class="zawartosc">
+                            <div class="fs-5"><b>Elementy</b></div>
+                            <div>0 Ofert</div>
+                            <img src="frontend/imgs/icons/klocek.png" class="ikony user-select-none" />
+                        </div>
+                        <div class="pasek" style="background-color: rgba(255, 0, 0, 0.148);"></div>
+                    </a>
+
+                </section>
+
+                <section class="col-md-4 d-flex justify-content-center justify-content-md-start">
+
+                    <a class="kafelek" href="frontend/html/kategoria.html">
+                        <div class="zawartosc">
+                            <div class="fs-5"><b>Figurki</b></div>
+                            <div>0 Ofert</div>
+                            <img src="frontend/imgs/icons/figurki.png" class="ikony user-select-none" />
+                        </div>
+                        <div class="pasek" style="background-color: rgba(0, 255, 42, 0.148);"></div>
+                    </a>
+
+                </section>
+
+
+                <div id="przeglad" class="col-12 mt-5 d-flex align-items-center ps-5">
+                    <h3><b>Przeglądaj:</b></h3>
+                    <div class="ms-auto me-2">
+                        <b>Wyświetlono: 0 elementów.</b>
+                    </div>
+                </div>
+
+                <aside class="col-3 d-none d-sm-block pt-4">
+
+                    <nav>
+
+                        <ul>
+
+                            <script>
+
+
+
+                                //tymczasowe
+                                let napis = ["-Zestawy-", "-Elementy-", "-Figurki-"];
+
+                                for (let j = 0; j < 3; j++) {
+                                    document.write(
+                                        `<li>
+                                                <b>${napis[j]}</b>
+                                                <ul>`
+                                    );
+
+                                    for (let i = 0; i < 3; i++) {
+                                        document.write(
+                                            `<details>
+                                                <summary>${2024 + i}</summary>
+                                                <ol>
+                                                    <li>Zestaw 1</li>
+                                                    <li>Zestaw 2</li>
+                                                    <li>Zestaw 3</li>
+                                                </ol>
+                                            </details>`
+                                        );
+                                    }
+
+                                    document.write(
+                                            `</ul>
+                                        </li>`
+                                    );
+
+                                }
+                            </script>
+
+                        </ul>
+
+                    </nav>
+
+                </aside>
+
+                <main class="col-sm-9 col-12 d-flex" style="overflow-x: hidden;">
+                    <div class="row g-3">
+
+                        <script>
+
+
+                            for (let i = 0; i < 9; i++) { //tymczasowo
+
+                                document.write(
+                                    `<a href="frontend/html/strona-produktu.html" class="col-xl-3 col-md-4 col-6">
+                                    
+                                        <div class="produkt">
+                                            <img src="frontend/imgs/icons/zestawniezaladowany.png" width="220">
+                                                
+                                            <div class="informacje">
+                                                <div class="nazwa"><b>Zestaw ${i + 1}</b></div>
+                                                <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
+                                            </div>
+                                        </div>
+                                        
+                                    </a>`
+
+                                );
+                            }
+
+                        </script>
+
+                </main>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <div id="footerlogo">
+            <img src="frontend/imgs/logos/LBRICKs-white.png" width="200px"><br>
+            <b><i>Wszystko w jednym miejsu</i></b>
+        </div>
+
+        <div id="linki">
+
+        </div>
+    </footer>
+
+    <script src="frontend/script/index.js"></script>
+    <script src="frontend/bootstrap/js/bootstrap.min.js"></script>
+</body>
+
+</html>
