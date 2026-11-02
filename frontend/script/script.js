@@ -13,6 +13,6 @@ function przesun(przycisk, kierunek) {
 
     artykul.dataset.indeks = i;
 
-    produkty.forEach((produkty, j) => produkty.style.transform = `translateX(${(j - i) * 100}%)` );
+    produkty.forEach((produkty, j) => produkty.style.transform = `translateX(${(j - i) * 100}%)`);
 
 };
