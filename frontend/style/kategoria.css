@@ -3,3 +3,9 @@ article{
     margin-top: 40px !important;
     height: 250px;
 }
+
+.produkt{
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
