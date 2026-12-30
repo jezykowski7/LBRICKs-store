@@ -1,4 +1,4 @@
-.sekcjanabaner {
+.sekcjanabaner{
     display: none;
     height: 290px;
     overflow: hidden;
@@ -11,7 +11,7 @@
 }
 
 
-.baner {
+.baner{
     user-select: none;
     height: 390px;
     width: auto;

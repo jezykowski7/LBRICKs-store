@@ -11,7 +11,6 @@ article{
 }
 
 .okladka{
-    width: 50%;
     float: left;
     display: flex;
     justify-content: center;
@@ -23,7 +22,19 @@ article{
     border-left: 5px solid #ececec;
     height: 90%;
     padding: 10px;
+    flex-direction: column;
+    align-items: flex-end;
 }
+
+.opis button{
+    background-color: rgb(255, 208, 0);
+    border-radius: 10px;
+    font-weight: bold;
+    position: absolute;
+    top: 180px;
+    align-self: flex-end;
+}
+
 
 .informacje{
     clear: both;
