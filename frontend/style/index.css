@@ -107,24 +107,17 @@ summary:hover, details ul li:hover{
     animation: AnimacjaBaneruKoniec 1s ease-out forwards;
 }
 
+.nastepny{ transform: translateX(-100%); }
 
 
 @keyframes AnimacjaBaneruStart {
-    from {
-        transform: translateX(100%);
-    }
+    from { transform: translateX(100%); }
 
-    to {
-        transform: translateX(0);
-    }
+    to { transform: translateX(0); }
 }
 
 @keyframes AnimacjaBaneruKoniec {
-    from {
-        transform: translateX(0);
-    }
+    from { transform: translateX(0); }
 
-    to {
-        transform: translateX(-100%);
-    }
+    to { transform: translateX(-100%); }
 }
