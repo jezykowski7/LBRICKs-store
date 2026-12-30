@@ -98,6 +98,41 @@ div main{
     font-weight: bold;
 }
 
+.ikona{
+    border: 4px solid black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.inneProdukty{
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    border-bottom: 1px dashed rgb(183, 183, 183);
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    transition: transform 0.3s linear;
+}
+
+.nastepny {
+    transform: translateX(100%);
+}
+
+.produkt{
+    margin: 3.5%;
+}
+
+.produkt:nth-child(3){
+    display: none;
+}
+
 
 @media (min-width: 992px){
     #panel{

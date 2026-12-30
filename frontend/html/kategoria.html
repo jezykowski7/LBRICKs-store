@@ -91,53 +91,7 @@
                 </div>
 
 
-                <script>
-
-                    for(let k = 0; k < 3 ;k++){
-                        document.write(`
-                            <article class="col-12 row" data-indeks="${k}">
-
-                                <div class="wiecej col-1 d-md-flex d-none" id="lewo" onclick='przesun(this, true)'>
-                                    <b class="ikona"><</b>
-                                </div>
-
-                                <section class="col-md-10 col-12 d-flex position-relative overflow-hidden">
-                        `)
-
-       
-                        for (let i = 0; i < 3; i++) {
-                            document.write(`<div class="inneProdukty ${i !== 0 ? "nastepny" : ""}">`);
-
-                            for (let j = 0; j < 5; j++) {
-                                document.write(`
-                                    <div class="produkt ${j === 4 ? "d-none d-xl-block" : ""}">
-                                        <img src="../imgs/icons/zestawniezaladowany.png" width="160">
-
-                                        <div class="informacje">
-                                            <div class="nazwa"><b>Zestaw ${j + 1}</b></div>
-                                        <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
-                                        </div>
-                                    </div>
-                                `);
-                            }
-
-                            document.write(`</div>`);
-
-                        }
-
-                    
-                        document.write(`
-                                </section>
-
-                                <div class="wiecej col-1 d-md-flex d-none ms-auto" id="prawo" onclick='przesun(this, false)'>
-                                    <b class="ikona">></b>
-                                </div>
-
-                            </article>
-                        `);
-                    }
-
-                </script>
+                
             
             </div>
 
