@@ -31,8 +31,17 @@ article{
     border-radius: 10px;
     font-weight: bold;
     position: absolute;
-    top: 180px;
+    top: 178px;
     align-self: flex-end;
+}
+
+
+.cena{
+    position: absolute;
+    align-self: flex-start;
+    top: 160px;
+    font-size: 40px;
+    
 }
 
 
