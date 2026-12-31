@@ -168,6 +168,19 @@ article{
 
 a{ text-decoration: none; }
 
+
+.dropPaska {
+    position: fixed;
+    text-align: center;
+    width: 200px;
+    top: 90px;
+    right: 0;
+    border: 2px solid rgb(124, 124, 124);
+    border-radius: 10px;
+}
+
+
+
 @media (max-width: 645px){
 
     #searchselect{
