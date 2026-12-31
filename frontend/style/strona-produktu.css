@@ -154,9 +154,6 @@ div main{
     margin: 3.5%;
 }
 
-.produkt:nth-child(3){
-    display: none;
-}
 
 
 @media (min-width: 992px){

@@ -129,21 +129,25 @@
                         <b class="ikona"><</b>
                     </div>
 
-                    <section class="col-md-10 col-12 d-flex position-relative overflow-hidden">
+                    <section class="col-md-10 col-12 d-md-flex d-none position-relative overflow-hidden">
 
                     <script>
                         for (let i = 0; i < 3; i++) {
-                            document.write(`<div class="inneProdukty ${i !== 0 ? "nastepny" : ""}">`);
+                            document.write(`<div class="inneProdukty row ${i !== 0 ? "nastepny" : ""}">`);
 
                             for (let j = 0; j < 4; j++) {
                                 document.write(`
-                                    <div class="produkt ${j === 3 ? "d-none d-xl-block" : ""}">
-                                        <img src="../imgs/icons/zestawniezaladowany.png" width="220">
+                                    <div class="col-xl-3 col-md-4 d-flex justify-content-center">
 
-                                        <div class="informacje">
-                                            <div class="nazwa"><b>Zestaw ${j + 1}</b></div>
-                                        <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
+                                        <div class="produkt ${j === 3 ? "d-none d-xl-block" : ""}">
+                                            <img src="../imgs/icons/zestawniezaladowany.png" width="220">
+
+                                            <div class="informacje">
+                                                <div class="nazwa"><b>Zestaw ${j + 1}</b></div>
+                                            <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
+                                            </div>
                                         </div>
+
                                     </div>
                                 `);
                             }
@@ -155,6 +159,30 @@
                     </script>
 
                     </section>
+                    <section class="col-12 d-md-none d-flex row m-0 p-0">
+
+                    <script>
+                        for (let i = 0; i < 12; i++) {
+                            document.write(`
+                                    <div class="col-6 d-flex justify-content-center my-3">
+
+                                        <div class="produkt m-0">
+                                            <img src="../imgs/icons/zestawniezaladowany.png" width="220">
+
+                                            <div class="informacje">
+                                                <div class="nazwa"><b>Zestaw 1</b></div>
+                                            <div class="sprzedawca">Sprzedawca:<b> Oficjalny sklep</b></div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                `);
+                        }
+
+                    </script>
+
+                    </section>
+
 
                     <div class="wiecej col-1 d-md-flex d-none ms-auto" id="prawo" onclick='przesun(this, false)'>
                         <b class="ikona">></b>

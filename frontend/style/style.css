@@ -1,5 +1,4 @@
-
-/*Style wspólne dla wszystkich plików html*/
+/*Style wspólne dla wszystkich plików*/
 
 body{
     padding: 0;
@@ -10,6 +9,8 @@ body{
     font-variation-settings: "wdth" 100;
     overflow-x: hidden;
 }
+
+img { user-select: none; }
 
 body main{
     height: auto;
