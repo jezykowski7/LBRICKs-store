@@ -8,6 +8,7 @@
     background-color: #fff187;
     position: absolute;
     left: 0;
+    top: 0;
 }
 
 
@@ -15,6 +16,8 @@
     user-select: none;
     height: 390px;
     width: auto;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 #baner{
@@ -142,9 +145,8 @@ summary:hover, details ul li:hover{
         scale: 1 !important;
     }
 
-    .sekcjanabaner { height: 290px !important; }
-
-    #baner{ 
+    .sekcjanabaner,
+     #baner{ 
         height: 290px;
     }
 }
