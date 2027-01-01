@@ -16,10 +16,11 @@
 }
 
 #baner{
-    display: flex;
+    height: 190px;
     margin-bottom: 190px;
     width: 100%; 
     overflow: hidden;
+    overflow: clip;
 }
 
 .kafelek{
