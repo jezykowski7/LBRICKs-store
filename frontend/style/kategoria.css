@@ -47,3 +47,12 @@ article{
 .informacje{
     clear: both;
 }
+
+/* tutaj znajduja sie klasy których bootstarp nie posiada wiec napisałem je */
+
+
+@media (min-width: 768px) {
+    .w-md-50{
+        width: 50% !important;
+    }
+}

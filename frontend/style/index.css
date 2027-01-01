@@ -1,6 +1,6 @@
 .sekcjanabaner{
     display: none;
-    height: 290px;
+    height: 190px;
     overflow: hidden;
     justify-content: center;
     align-items: center;
@@ -16,6 +16,8 @@
     height: 390px;
     width: auto;
 }
+
+#baner{ margin-bottom: 190px; }
 
 .kafelek{
     width: 300px;
@@ -120,4 +122,22 @@ summary:hover, details ul li:hover{
     from { transform: translateX(0); }
 
     to { transform: translateX(-100%); }
+}
+
+
+
+/* tutaj znajduja sie klasy których bootstarp nie posiada wiec napisałem je */
+
+.scale-050{
+    scale: 0.5 !important;
+}
+
+@media (min-width: 768px) {
+    .scale-md-100{
+        scale: 1 !important;
+    }
+
+    .sekcjanabaner { height: 290px !important; }
+
+    #baner{ margin-bottom: 290px; }
 }

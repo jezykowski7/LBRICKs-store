@@ -71,7 +71,7 @@
                     <button class="mx-1"><i class="icon-user"></i></button>
                     <button class="ms-1" id="PrzyciskKoszyka" onfocus="dropKoszyka()" onblur="dropKoszyka()"><i class="icon-basket"></i></button>
 
-                    <ul id="koszyk" class="bg-light">
+                    <ul id="koszyk" class="bg-light" onmousedown="event.preventDefault()">
 
                         <li>
                             <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
@@ -119,22 +119,22 @@
 
             <div class="row">
 
-                <section class="d-none d-sm-block" style="margin-bottom: 290px;">
+                <section id="baner">
 
-                    <a class="col-12 d-sm-flex sekcjanabaner" href="frontend/html/kategoria.html">
-                        <img src="frontend/imgs/banners/baner1.png" class="baner" alt="banner1" title="Zobacz Ofertę">
+                    <a class="col-12 d-flex sekcjanabaner" href="frontend/html/kategoria.html">
+                        <img src="frontend/imgs/banners/baner1.png" class="baner scale-050 scale-md-100" alt="banner1" title="Zobacz Ofertę">
                     </a>
 
-                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="index.html">
-                        <img src="frontend/imgs/banners/baner2.png" class="baner" alt="banner2" title="Załóż konto">
+                    <a class="col-12 d-flex sekcjanabaner nastepny" href="index.html">
+                        <img src="frontend/imgs/banners/baner2.png" class="baner scale-050 scale-md-100" alt="banner2" title="Załóż konto">
                     </a>
 
-                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="frontend/html/strona-produktu.html">
-                        <img src="frontend/imgs/banners/baner3.png" class="baner" alt="banner3" title="Idealna oferta">
+                    <a class="col-12 d-flex sekcjanabaner nastepny" href="frontend/html/strona-produktu.html">
+                        <img src="frontend/imgs/banners/baner3.png" class="baner scale-050 scale-md-100" alt="banner3" title="Idealna oferta">
                     </a>
 
-                    <a class="col-12 d-sm-flex sekcjanabaner nastepny" href="index.html">
-                        <img src="frontend/imgs/banners/baner4.png" class="baner" alt="banner4"
+                    <a class="col-12 d-flex sekcjanabaner nastepny" href="index.html">
+                        <img src="frontend/imgs/banners/baner4.png" class="baner scale-050 scale-md-100" alt="banner4"
                             title="Wszystko w jednym miejscu">
                     </a>
 
@@ -273,7 +273,7 @@
     <footer>
         <div id="footerlogo">
             <img src="frontend/imgs/logos/LBRICKs-white.png" width="200px"><br>
-            <b><i>Wszystko w jednym miejsu</i></b>
+            <b><i>Wszystko w jednym miejscu</i></b>
         </div>
 
         <div id="linki">
