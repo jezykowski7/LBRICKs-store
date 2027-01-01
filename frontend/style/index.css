@@ -1,5 +1,4 @@
 .sekcjanabaner{
-    display: none;
     height: 190px;
     overflow: hidden;
     justify-content: center;
@@ -7,7 +6,6 @@
     background-color: #fff187;
     position: absolute;
     left: 0;
-    top: 260;
 }
 
 
@@ -17,9 +15,11 @@
     width: auto;
 }
 
-#baner{ 
-    margin-bottom: 190px; 
-    overflow: hidden; 
+#baner{
+    display: flex;
+    margin-bottom: 190px;
+    width: 100%; 
+    overflow: hidden;
 }
 
 .kafelek{
