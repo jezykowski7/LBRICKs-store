@@ -17,7 +17,10 @@
     width: auto;
 }
 
-#baner{ margin-bottom: 190px; }
+#baner{ 
+    margin-bottom: 190px; 
+    overflow: hidden; 
+}
 
 .kafelek{
     width: 300px;
