@@ -180,14 +180,14 @@ a{ text-decoration: none; }
     border-radius: 10px;
 }
 
-#ilosc{
+.ilosc{
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 
-#ilosc input{
+.ilosc input{
     text-decoration: none;
     border: 2px solid black;
     height: 40px;
@@ -196,7 +196,7 @@ a{ text-decoration: none; }
 }
 
 
-#ilosc input:focus{
+.ilosc input:focus{
     border: 2px solid black;
     background-color: rgba(0,0,0,0.1);
     outline: none;

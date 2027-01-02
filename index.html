@@ -44,7 +44,7 @@
             </form>
 
 
-            <button type="button" class="navbar-toggler border-0 ms-auto me-2 user-select-none" onfocus="dropPaska()" onblur="dropPaska()">
+            <button type="button" id="PrzyciskMenu" class="navbar-toggler border-0 ms-auto me-2 user-select-none" onfocus="dropPaska()" onblur="dropPaska()">
                 <img src="frontend/imgs/icons/burger-brick.png" width="50" height="50" alt="burger-brick">
             </button>
 
@@ -70,44 +70,43 @@
                 <div class="mx-3">
                     <button class="mx-1"><i class="icon-user"></i></button>
                     <button class="ms-1" id="PrzyciskKoszyka" onfocus="dropKoszyka()" onblur="dropKoszyka()"><i class="icon-basket"></i></button>
-
-                    <ul id="koszyk" class="bg-light" onmousedown="event.preventDefault()">
-
-                        <li>
-                            <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
-                            <div class="me-auto">Cena: 100 <i>zł</i></div>
-                            <div id="ilosc" style="scale: 0.6;">
-                                <button style="border-right: none;" class="zmianaIlosci">-</button>
-                                <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput()" value="1" id="ile">
-                                <button style="border-left: none;" class="zmianaIlosci">+</button>
-                            </div>
-                        </li>
-
-                        <li>
-                            <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
-                            <div class="me-auto">Cena: 100 <i>zł</i></div>
-                            <div id="ilosc" style="scale: 0.6;">
-                                <button style="border-right: none;" class="zmianaIlosci">-</button>
-                                <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput()" value="1" id="ile">
-                                <button style="border-left: none;" class="zmianaIlosci">+</button>
-                            </div>
-                        </li>
-
-                        <li>
-                            <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
-                            <div class="me-auto">Cena: 100 <i>zł</i></div>
-                            <div id="ilosc" style="scale: 0.6;">
-                                <button style="border-right: none;" class="zmianaIlosci">-</button>
-                                <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput()" value="1" id="ile">
-                                <button style="border-left: none;" class="zmianaIlosci">+</button>
-                            </div>
-                        </li>
-
-                    </ul>
-
                 </div>
 
             </div>
+
+            <ul id="koszyk" class="bg-light" onmousedown="event.target.closest('input') ? '' : event.preventDefault()">
+
+                <li>
+                    <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
+                    <div class="me-auto">Cena: 100 <i>zł</i></div>
+                    <div class="ilosc" style="scale: 0.6;">
+                        <button style="border-right: none;" class="zmianaIlosci">-</button>
+                        <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput(this)" value="1" class="ile">
+                        <button style="border-left: none;" class="zmianaIlosci">+</button>
+                    </div>
+                </li>
+
+                <li>
+                    <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
+                    <div class="me-auto">Cena: 100 <i>zł</i></div>
+                    <div class="ilosc" style="scale: 0.6;">
+                        <button style="border-right: none;" class="zmianaIlosci">-</button>
+                        <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput(this)" value="1" class="ile">
+                        <button style="border-left: none;" class="zmianaIlosci">+</button>
+                    </div>
+                </li>
+
+                <li>
+                    <div class="me-5"><img src="frontend/imgs/icons/zestawniezaladowany.png" width="35" class="me-2">Zestaw 1</div>
+                    <div class="me-auto">Cena: 100 <i>zł</i></div>
+                    <div class="ilosc" style="scale: 0.6;">
+                        <button style="border-right: none;" class="zmianaIlosci">-</button>
+                        <input type="text" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" onblur="pustyInput(this)" value="1" class="ile">
+                        <button style="border-left: none;" class="zmianaIlosci">+</button>
+                    </div>
+                </li>
+
+            </ul>
 
         </nav>
 
