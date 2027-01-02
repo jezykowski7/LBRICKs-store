@@ -16,7 +16,6 @@
     user-select: none;
     height: 390px;
     width: auto;
-    max-width: 100%;
     object-fit: contain;
 }
 
@@ -146,7 +145,7 @@ summary:hover, details ul li:hover{
     }
 
     .sekcjanabaner,
-     #baner{ 
+    #baner{ 
         height: 290px;
     }
 }
